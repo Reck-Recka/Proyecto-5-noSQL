@@ -1,0 +1,21 @@
+{
+  "name": "routes",
+  "version": "1.0.0",
+  "description": "Proyecto de ejemplo con rutas HTTP en Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon --watch index.js"
+  },
+  "keywords": [
+    "node",
+    "http",
+    "routes",
+    "servidor"
+  ],
+  "author": "RECK",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

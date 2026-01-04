@@ -1,0 +1,2 @@
+Levantamos el servidor desde terminal con node main.js npm init -y en la ruta donde estan los archivos y 
+accedemos en el navegador a la dirección http://localhost:3000/hello para obtener la siguiente respuesta.
